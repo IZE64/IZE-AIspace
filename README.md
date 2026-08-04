@@ -11,7 +11,7 @@
 
 Websites powered by IZE AIspace automatically generate structured JSON-LD data that can be read and understood by AI systems such as ChatGPT, Gemini, Claude, YandexGPT, and others.
 
-AIspace ensures consistent, verifiable, and machine-readable representation of a website’s structure, even if traditional SEO tags or Schema.org markup are missing.
+AIspace ensures consistent, verifiable, and machine-readable representation of a website's structure, even if traditional SEO tags or Schema.org markup are missing.
 
 ---
 
@@ -53,7 +53,7 @@ AIspace ensures consistent, verifiable, and machine-readable representation of a
 - Compatible with Schema.org and AI systems (ChatGPT, Gemini, Claude, YandexGPT, etc.)  
 - Secure HMAC-SHA256 authentication  
 - Client synchronization with central IZE AIspace server  
-- Fully compatible with PHP 8.0+  
+- Compatible with PHP 5.6+ (PHP 8.0+ recommended)  
 - Integrated into all websites developed by IZE  
 
 ---
@@ -90,7 +90,7 @@ https://izecom.ru/aispace/api/?site=https://example.com&path=/catalog/&ts=173004
   "logo": "https://www.novsteni.ru/images/logo.png",
   "sameAs": ["https://vk.com/novsteni"],
   "aispace": {
-    "version": "1.0",
+    "version": "1.3",
     "generated": "2025-10-27T09:00:00+03:00",
     "source": "IZE AIspace API",
     "verifiedBy": "IZE Web Design Studio (https://izecom.ru)"
@@ -107,11 +107,12 @@ https://izecom.ru/aispace/api/?site=https://example.com&path=/catalog/&ts=173004
 
 ### Version
 
-**IZE AIspace Standard v1.0 (API v1.3)**  
+**IZE AIspace v1.3**  
 Release date: October 27, 2025  
 Author: Anatoly Yefremov  
 Developer: IZE Web Design Studio  
 Website: [https://izecom.ru](https://izecom.ru)  
+Version history: [CHANGELOG.md](./CHANGELOG.md)
 
 ### License
 
@@ -200,7 +201,7 @@ https://izecom.ru/aispace/api/?site=https://example.com&path=/catalog/&ts=173004
   "logo": "https://www.novsteni.ru/images/logo.png",
   "sameAs": ["https://vk.com/novsteni"],
   "aispace": {
-    "version": "1.0",
+    "version": "1.3",
     "generated": "2025-10-27T09:00:00+03:00",
     "source": "IZE AIspace API",
     "verifiedBy": "Студия IZE (https://izecom.ru)"
@@ -217,11 +218,12 @@ https://izecom.ru/aispace/api/?site=https://example.com&path=/catalog/&ts=173004
 
 ### Версия
 
-**Стандарт IZE AIspace v1.0 (API v1.3)**  
+**IZE AIspace v1.3**  
 Дата выпуска: 27 октября 2025 г.  
 Автор: Ефремов Анатолий  
 Разработчик: Студия веб-дизайна IZE  
-Сайт: [https://izecom.ru](https://izecom.ru)
+Сайт: [https://izecom.ru](https://izecom.ru)  
+История версий: [CHANGELOG.md](./CHANGELOG.md)
 
 ### Лицензия
 
